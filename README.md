@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 attendance-system/
 │
 ├── server.js
@@ -93,3 +94,7 @@ attendance-system/
 🔥 validators/
 
 👉 request validation
+=======
+# common-system
+this is common system
+>>>>>>> e5027ccac34f3ba431f7eb4248ac4b08a5efb3cb
