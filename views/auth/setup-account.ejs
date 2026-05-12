@@ -1,0 +1,93 @@
+<div class="auth-page">
+  <div class="auth-card wizard-card">
+    <div class="auth-logo">✚</div>
+
+    <div class="step-header">
+      <span id="stepText">Step 1 of 5</span>
+      <h1 id="stepTitle">Select Role</h1>
+      <p id="stepDesc">Choose how you want to use this platform.</p>
+    </div>
+
+    <form id="setupWizardForm" enctype="multipart/form-data">
+      <!-- STEP 1 -->
+      <div class="wizard-step active" data-step="1">
+        <div class="choice-grid">
+          <button type="button" class="choice-card" data-role="admin">
+            <strong>Admin</strong>
+            <span>Create and manage an organization</span>
+          </button>
+
+          <button type="button" class="choice-card" data-role="user">
+            <strong>User</strong>
+            <span>Join an existing organization</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="wizard-step" data-step="2">
+        <div class="choice-grid">
+          <button type="button" class="choice-card" data-platform="healthcare">
+            <strong>Healthcare</strong>
+            <span>Hospital, clinic, healthcare team</span>
+          </button>
+
+          <button type="button" class="choice-card" data-platform="education">
+            <strong>Education</strong>
+            <span>School, college, institute</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="wizard-step" data-step="3">
+        <select id="wizardSubPlatform" required>
+          <option value="">Select Sub Platform</option>
+        </select>
+      </div>
+
+      <!-- STEP 4 -->
+      <div class="wizard-step" data-step="4">
+        <input type="text" id="organizationName" placeholder="Organization Name" style="display:none;" />
+        <input type="text" id="joinCode" placeholder="Organization Join Code" style="display:none;" />
+      </div>
+
+      <!-- STEP 5 -->
+      <div class="wizard-step" data-step="5">
+        <label class="field-label">Profile Image</label>
+        <input type="file" id="image" name="image" accept="image/*" />
+
+        <input type="text" id="phone" placeholder="Phone Number" />
+
+        <input type="text" id="designation" placeholder="Designation" />
+
+        <textarea id="address" placeholder="Your Address"></textarea>
+
+        <div id="adminOrgDetails" style="display:none;">
+          <hr class="divider" />
+
+          <label class="field-label">Organization Logo</label>
+          <input type="file" id="logo" name="logo" accept="image/*" />
+
+          <input type="email" id="orgEmail" placeholder="Organization Email" />
+          <input type="text" id="orgPhone" placeholder="Organization Phone" />
+          <textarea id="orgAddress" placeholder="Organization Address"></textarea>
+        </div>
+      </div>
+
+      <div class="wizard-actions">
+        <button type="button" id="backBtn" class="secondary-btn" style="display:none;">
+          Back
+        </button>
+
+        <button type="button" id="nextBtn">
+          Next
+        </button>
+
+        <button type="submit" id="completeBtn" style="display:none;">
+          Complete Setup
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
